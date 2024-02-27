@@ -1,11 +1,11 @@
-### Overview
+## Overview
 The Retail Quick Application shows how you can integrate Windows Live Platform services into a Silverlight E-commerce site.
 
 ~~See it running at the [demo site](http://retail.mslivelabs.com/)~~
 
 ![](https://cdnslenderstudios.web.app/img/pout/prj-tafiti-archive/retail/retail-1.png) ![](https://cdnslenderstudios.web.app/img/pout/prj-tafiti-archive/retail/retail-2.png) ![](https://cdnslenderstudios.web.app/img/pout/prj-tafiti-archive/retail/retail-3.png)
 
-### Services and Technologies
+## Services and Technologies
 Retail uses the following services and technologies:
 * ~~[Silverlight Streaming](http://dev.live.com/silverlight)~~ for streaming video<br>
      - _Archived:_ [https://web.archive.org/web/20091223091103/http://dev.live.com/silverlight/](https://web.archive.org/web/20091223091103/http://dev.live.com/silverlight/)
