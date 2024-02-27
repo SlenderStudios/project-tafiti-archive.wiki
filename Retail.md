@@ -1,4 +1,3 @@
-# Retail
 ### Overview
 The Retail Quick Application shows how you can integrate Windows Live Platform services into a Silverlight E-commerce site.
 
