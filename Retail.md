@@ -8,7 +8,7 @@ The Retail Quick Application shows how you can integrate Windows Live Platform s
 
 ### Services and Technologies
 Retail uses the following services and technologies:
-* [Silverlight Streaming](http://dev.live.com/silverlight) for streaming video
-* [Windows Live ID Web Authentication](http://dev.live.com/liveid) for user authentication
-* [Messenger Activity SDK](http://dev.live.com/messenger) for customer service
+* ~~[Silverlight Streaming](http://dev.live.com/silverlight)~~ for streaming video
+* ~~[Windows Live ID Web Authentication](http://dev.live.com/liveid)~~ for user authentication
+* ~~[Messenger Activity SDK](http://dev.live.com/messenger)~~ for customer service
 * Silverlight 2.0 Beta 2
