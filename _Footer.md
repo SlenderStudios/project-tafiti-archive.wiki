@@ -1,1 +1,1 @@
-_Some Documentation is taken directly from the original Windows Live Quick Apps Wiki Pages and modified to appear more complete. The rest is created from scratch by Slender Studios. All documentation is open source under the Ms-PL license._
+_All application documentation is taken directly from the original Windows Live Quick Apps Wiki Pages and modified to appear more complete. The rest is created from scratch by Slender Studios. All documentation is free to read and open source under the Ms-PL license._
