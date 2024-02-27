@@ -6,4 +6,4 @@ Welcome to the homepage of the **_Project Tafitit Archive_** Wiki! Here, you wil
 This wiki contains small descriptions and readme information for each of the Windows Live Quick Apps.
 
 ---
-Thank you for taking an interest in the ***Project Tafiti Archive***!
+Thank you for taking an interest in ***Project Tafiti Archive***!
