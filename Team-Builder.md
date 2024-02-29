@@ -11,8 +11,9 @@ The following technologies have been used in the Team Builder
 * ~~[Virtual Earth](http://dev.live.com/virtualearth)~~
      - _Archived:_ [https://web.archive.org/web/20080516015555/http://dev.live.com/virtualearth](https://web.archive.org/web/20080516015555/http://dev.live.com/virtualearth)
 * Windows Live Messenger IM Control
-* ~~[AjaxControlToolkit](http://www.codeplex.com/AtlasControlToolkit)~~
-     - _Archived:_ [https://web.archive.org/web/20080730103355/http://www.codeplex.com/AjaxControlToolkit](https://web.archive.org/web/20080730103355/http://www.codeplex.com/AjaxControlToolkit)
+* ~~[AjaxControlToolkit](http://www.codeplex.com/ajaxcontroltoolkit)~~
+     - _Archived:_ [https://web.archive.org/web/20101103050420/http://www.codeplex.com/ajaxcontroltoolkit](https://web.archive.org/web/20101103050420/http://www.codeplex.com/AtlasControlToolkit)
+     - _Updated Repository:_ [https://github.com/DevExpress/AjaxControlToolkit](https://github.com/DevExpress/AjaxControlToolkit)
 * SQL EXPRESS 2008
 * IIS
 * HTML / JavaScript / CSS
