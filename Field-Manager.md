@@ -14,8 +14,9 @@ The following technologies have been used in the Field Manager
      - _Archived:_ [https://web.archive.org/web/20101102063218/http://dev.live.com/virtualearth](https://web.archive.org/web/20101102063218/http://dev.live.com/virtualearth)
 * ~~[Windows Live Alerts](http://dev.live.com/alerts)~~
      - _Archived:_ [https://web.archive.org/web/20101102063218/http://dev.live.com/alerts](https://web.archive.org/web/20101102063218/http://dev.live.com/alerts)
-* ~~[AjaxControlToolkit](http://www.codeplex.com/AtlasControlToolkit)~~
-     - _Archived:_ [https://web.archive.org/web/20101102063218/http://www.codeplex.com/AtlasControlToolkit](https://web.archive.org/web/20101102063218/http://www.codeplex.com/AtlasControlToolkit)
+* ~~[AjaxControlToolkit](http://www.codeplex.com/ajaxcontroltoolkit)~~
+     - _Archived:_ [https://web.archive.org/web/20101103050420/http://www.codeplex.com/ajaxcontroltoolkit](https://web.archive.org/web/20101103050420/http://www.codeplex.com/AtlasControlToolkit)
+     - _Updated Repository:_ [https://github.com/DevExpress/AjaxControlToolkit](https://github.com/DevExpress/AjaxControlToolkit)
 * SQL EXPRESS 2008
 * IIS
 * HTML / JavaScript / CSS
